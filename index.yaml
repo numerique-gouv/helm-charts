@@ -11,6 +11,15 @@ entries:
     version: 0.0.1-devel
   grist:
   - apiVersion: v2
+    appVersion: 1.7.23
+    created: "2026-11-30T10:16:16.466838992Z"
+    digest: da86fbd6d3ff23fe105d896db1b0a1a72080b4b47c2955e3959fa2bd847eac3f
+    name: grist
+    type: application
+    urls:
+    - https://numerique-gouv.github.io/helm-charts/grist-5.7.3.tgz
+    version: 5.7.3
+  - apiVersion: v2
     appVersion: 1.7.22
     created: "2026-10-30T10:00:22.139326783Z"
     digest: ad8cfc9a9d92abe67bf867e444f8b69d4ae91e82bf13710dd5a54d41583c3dbc
@@ -357,11 +366,11 @@ entries:
     version: 5.2.7
   plane:
   - apiVersion: v2
-    created: "2026-10-30T10:00:22.140334097Z"
-    digest: 3ea04ec5c8ae586ce4ef254e93f175fc2bea8201ab594237991f6789ab34ae6d
+    created: "2026-11-30T10:16:16.467878514Z"
+    digest: 11303601a5a8b176d30699160e3c27908a61be463ec6ade57d8f4ba900f0651e
     name: plane
     type: application
     urls:
     - https://numerique-gouv.github.io/helm-charts/plane-0.0.1-devel.tgz
     version: 0.0.1-devel
-generated: "2026-10-30T10:00:22.138194836Z"
+generated: "2026-11-30T10:16:16.465273518Z"
