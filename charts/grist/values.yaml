@@ -454,8 +454,18 @@ loadBalancer:
   ## @param loadBalancer.sidecars Add sidecars containers to loadBalancer deployment
   sidecars: []
 
+  ## @param loadBalancer.podSecurityContext Security context of the load balancer Pod (e.g. fsGroup, seccompProfile)
+  ## Example:
+  ## podSecurityContext:
+  ##   fsGroup: 1000
+  ##   fsGroupChangePolicy: OnRootMismatch
+  ##   seccompProfile:
+  ##     type: RuntimeDefault
+  ##
+  podSecurityContext: {}
+
   ## @skip loadBalancer.securityContext
-  ## @extra loadBalancer.securityContext Configure load balancer Pod security context
+  ## @extra loadBalancer.securityContext Configure load balancer container security context
   ## @skip loadBalancer.securityContext.runAsUser
   ## @skip loadBalancer.securityContext.runAsGroup
   securityContext:
