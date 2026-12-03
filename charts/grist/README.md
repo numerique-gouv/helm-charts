@@ -197,7 +197,8 @@ helm repo update
 | `loadBalancer.replicas`                                    | Amount of load balancer replicas                                                                     | `2`            |
 | `loadBalancer.shareProcessNamespace`                       | Enable share process namespace between containers                                                    | `false`        |
 | `loadBalancer.sidecars`                                    | Add sidecars containers to loadBalancer deployment                                                   | `[]`           |
-| `loadBalancer.securityContext`                             | Configure load balancer Pod security context                                                         |                |
+| `loadBalancer.podSecurityContext`                          | Security context of the load balancer Pod (e.g. fsGroup, seccompProfile)                             | `{}`           |
+| `loadBalancer.securityContext`                             | Configure load balancer container security context                                                   |                |
 | `loadBalancer.envVars`                                     | Configure load balancer container environment variables                                              | `{}`           |
 | `loadBalancer.envVars.BY_VALUE`                            | Example environment variable by setting value directly                                               |                |
 | `loadBalancer.envVars.FROM_CONFIGMAP.configMapKeyRef.name` | Name of a ConfigMap when configuring env vars from a ConfigMap                                       |                |
